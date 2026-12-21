@@ -1,6 +1,6 @@
 # ULKER22 optical and infrared analysis
 
-Mustafa Bulutoglulari | Marsirius AI Labs | 21 December 2026
+Mustafa Bulutoglulari | [ORCID](https://orcid.org/0009-0007-7950-8040) | Marsirius AI Labs | 21 December 2026
 
 **[Read the preprint (PDF)](preprint.pdf)** · v1.0 · Not peer reviewed
 
