@@ -1,10 +1,28 @@
 cff-version: 1.2.0
-message: "Please cite the preprint and this release if these calculations support your research."
+type: software
+message: "Please cite the Zenodo preprint and this software release if you use these calculations. The DOI identifies the preprint only."
 title: "ULKER22 Follow-up of Hestia-2: Predicting W2 Positions and Testing Seasonal Optical Variability"
 authors:
   - family-names: "Bulutoglulari"
     given-names: "Mustafa"
     affiliation: "Marsirius AI Labs"
 version: "1.0.0"
-date-released: 2026-12-21
+date-released: "2026-12-21"
 repository-code: "https://github.com/mbmarsirius/ulker22-hestia2"
+url: "https://github.com/mbmarsirius/ulker22-hestia2/releases/tag/v1.0.0"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "ULKER22 Follow-up of Hestia-2: Predicting W2 Positions and Testing Seasonal Optical Variability"
+  authors:
+    - family-names: "Bulutoglulari"
+      given-names: "Mustafa"
+      affiliation: "Marsirius AI Labs"
+  publisher:
+    name: "Zenodo"
+  year: 2026
+  month: 12
+  date-published: "2026-12-21"
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25502183"
+  url: "https://zenodo.org/records/25502183"

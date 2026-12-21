@@ -4,6 +4,8 @@ Mustafa Bulutoglulari | Marsirius AI Labs | 21 December 2026
 
 **[Read the preprint (PDF)](preprint.pdf)** · v1.0 · Not peer reviewed
 
+[Abstract and citation files](https://mbmarsirius.github.io/mustafa-bulutoglulari/hestia-2/) · [DOI 10.5281/zenodo.25502183](https://doi.org/10.5281/zenodo.25502183) · [Mustafa Bulutoglulari — publications](https://mbmarsirius.github.io/mustafa-bulutoglulari/)
+
 This repository reproduces two calculations from *ULKER22 Follow-up of Hestia-2: Predicting W2 Positions and Testing Seasonal Optical Variability*. The target is Gaia DR3 5628404318169472, also known as Hestia-2.
 
 Run the following command from this directory with Python 3.9 or later. The program uses the standard library, reads three derived tables, and prints results and consistency checks. It runs offline and writes no output files.
