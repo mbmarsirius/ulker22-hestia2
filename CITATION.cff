@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and this release if these calculations support your research."
+title: "ULKER22 Follow-up of Hestia-2: Predicting W2 Positions and Testing Seasonal Optical Variability"
+authors:
+  - family-names: "Bulutoglulari"
+    given-names: "Mustafa"
+    affiliation: "Marsirius AI Labs"
+version: "1.0.0"
+date-released: 2026-12-21
+repository-code: "https://github.com/mbmarsirius/ulker22-hestia2"
