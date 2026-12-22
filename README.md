@@ -1,12 +1,27 @@
-# ULKER22 optical and infrared analysis
+# ULKER22 Follow-up of Hestia-2 with WISE and NEOWISE — Motion of the Infrared Excess and Limits on a Stationary Contribution
 
-Mustafa Bulutoglulari | [ORCID](https://orcid.org/0009-0007-7950-8040) | Marsirius AI Labs | 21 December 2026
+Mustafa Bulutoglulari · [ORCID](https://orcid.org/0009-0007-7950-8040) · Marsirius AI Labs · 22 December 2026
 
-**[Read the preprint (PDF)](preprint.pdf)** · v1.0 · Not peer reviewed
+**[Preprint PDF, 8 pages](preprint.pdf)** · [Version 2.0.0](https://github.com/mbmarsirius/ulker22-hestia2/releases/tag/v2.0.0) · Not peer reviewed
 
-[Abstract and citation files](https://mbmarsirius.github.io/mustafa-bulutoglulari/hestia-2/) · [DOI 10.5281/zenodo.25502183](https://doi.org/10.5281/zenodo.25502183) · [Mustafa Bulutoglulari — publications](https://mbmarsirius.github.io/mustafa-bulutoglulari/)
+[Version 1 DOI](https://doi.org/10.5281/zenodo.25502183) · [Original analysis](https://github.com/mbmarsirius/ulker22-hestia2/releases/tag/v1.0.0) · [Author and publications](https://mbmarsirius.github.io/mustafa-bulutoglulari/)
 
-This repository reproduces two calculations from *ULKER22 Follow-up of Hestia-2: Predicting W2 Positions and Testing Seasonal Optical Variability*. The target is Gaia DR3 5628404318169472, also known as Hestia-2.
+## What changed in version 2
+
+The extended preprint adds a prediction for three earlier WISE visits. The two-dimensional RMS error is 18.6 mas for an excess moving with the star and 342.6 mas for an entirely stationary excess. These models condition on measured fluxes. A separate 24-visit analysis limits a stationary fraction to 24.6% under a 100 mas error budget with no additional drift. Allowing color and era offsets raises the limit to 39.7%. An unrestricted drift removes this constraint.
+
+The bounds depend on calibration and the adopted stellar contribution. They are feasibility limits. Neither the physical origin of the excess nor a causal link to the optical dimming is established.
+
+## Reproduce the additional results
+
+See the [measurements and code](analysis-v2/) for the input definitions, units and limitations. Use a Python environment with the packages in [requirements.txt](analysis-v2/requirements.txt). Run in a writable copy with assertions enabled.
+
+```sh
+cd analysis-v2
+python3 -B check.py
+```
+
+## Reproduce the original tests from the repository root
 
 Run the following command from this directory with Python 3.9 or later. The program uses the standard library, reads three derived tables, and prints results and consistency checks. It runs offline and writes no output files.
 
@@ -54,6 +69,6 @@ Additional background includes [Pinho’s screening](https://doi.org/10.5281/zen
 
 ## Provenance and review
 
-This preprint reports an archival analysis of public observations. OpenAI Codex and multiple AI agents were used for study design, literature review, code, data analysis, verification, plotting and manuscript drafting. The author reviewed the methods, results and figures and takes scientific responsibility. The linked software reproduces the reported core comparisons from derived tables. No journal peer review is claimed.
+This preprint reports an archival analysis of public observations. OpenAI Codex and multiple AI agents were used for study design, literature review, code, data analysis, verification, plotting and manuscript drafting. The author reviewed the methods, analyses, code outputs and figures and takes scientific responsibility for this work. The linked software reproduces the reported core comparisons from derived tables. No journal peer review is claimed.
 
 Please cite the named author, paper title, version, date and repository URL. Original observations and third-party products remain subject to their respective terms.

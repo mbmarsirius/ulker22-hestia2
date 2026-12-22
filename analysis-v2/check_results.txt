@@ -1,0 +1,37 @@
+Forward beta, RMS 0 59.784799972594826
+Forward beta, RMS 1 269.3944927114541
+Largest difference in predicted Gaia position (mas) 0.019931556208392594
+Historic date, N, flux, q, errors, separation, field median 1 13 14.4582 0.5528 25.2837 437.0688 461.7922 40.2161
+Historic date, N, flux, q, errors, separation, field median 2 13 13.3191 0.5149 16.3058 348.9505 356.3784 37.0774
+Historic date, N, flux, q, errors, separation, field median 3 12 12.0529 0.4624 11.7451 198.5634 209.2188 60.6946
+Backcast RMS, tie, omissions [18.646649462023365, 342.64804286784533] 170.90887613718346 33
+Same frames, primary and Moffat RMS [25.222971675332392, 347.90294119545587] [52.27037414723227, 369.0635992307617]
+Range of visit means, min excess exposure 12.186736216654966 19.564976310796602 4.8268160249342005
+Joint fit and residual template cosine [ 0.11229168 -0.81319594] 0.9819545256413851
+Stationary law, estimate, RMS beta 0.0120197305842273 32.44154421348067
+Stationary law, estimate, RMS C 0.06490830549495218 32.48090235974153
+Leave year out, beta, RMS 0 36.986368733526994
+Leave year out, beta, RMS 0.05 37.519710291502406
+Leave year out, beta, RMS 0.25 60.822181885759804
+Control median bracketing budgets (mas) 98.5193249262 98.59533835905
+Overlapping brackets base beta 60 mas with drift budget 0 0.1036854 0.1037254
+Overlapping brackets base beta 75 mas with drift budget 0 0.167513 0.1675446
+Overlapping brackets base beta 100 mas with drift budget 0 0.2455865 0.2456282
+Overlapping brackets base C 60 mas with drift budget 0 0.8144786 0.8147466
+Overlapping brackets base C 75 mas with drift budget 0 1.2977082 1.2980289
+Overlapping brackets base C 100 mas with drift budget 0 1.9982953 1.9986344
+Overlapping brackets calib beta 60 mas with drift budget 0 0.1890096 0.1890545
+Overlapping brackets calib beta 75 mas with drift budget 0 0.2711023 0.2711557
+Overlapping brackets calib beta 100 mas with drift budget 0 0.3967316 0.3967953
+Overlapping brackets calib C 60 mas with drift budget 0 1.5099492 1.5103093
+Overlapping brackets calib C 75 mas with drift budget 0 2.1711342 2.1715664
+Overlapping brackets calib C 100 mas with drift budget 0 3.1939196 3.1944377
+Overlapping brackets hard beta 100 mas with drift budget 0 0.6157555 0.615864
+Overlapping brackets base beta 100 mas with drift budget 3 0.2976071 0.2976558
+Overlapping brackets base beta 60 mas with drift budget inf 1.0 1.0
+Overlapping brackets hard C 100 mas with drift budget 0 4.826816 4.826816
+Overlapping brackets base C 100 mas with drift budget 3 2.421578 2.4219738
+Overlapping brackets base C 60 mas with drift budget inf 4.826816 4.826816
+Within-year rho, two-sided tail count -0.7142857142857142 98
+Eligible windows, minimum, adjusted best and primary tails 46 74 490 568
+All checks passed
