@@ -4,7 +4,7 @@ Mustafa Bulutoglulari · [ORCID](https://orcid.org/0009-0007-7950-8040) · Marsi
 
 **[Preprint PDF, 8 pages](preprint.pdf)** · [Version 2.0.0](https://github.com/mbmarsirius/ulker22-hestia2/releases/tag/v2.0.0) · Not peer reviewed
 
-[Version 1 DOI](https://doi.org/10.5281/zenodo.25502183) · [Original analysis](https://github.com/mbmarsirius/ulker22-hestia2/releases/tag/v1.0.0) · [Author and publications](https://mbmarsirius.github.io/mustafa-bulutoglulari/)
+[Version 2 DOI](https://doi.org/10.5281/zenodo.25533220) · [Version 1 DOI](https://doi.org/10.5281/zenodo.25502183) · [Original analysis](https://github.com/mbmarsirius/ulker22-hestia2/releases/tag/v1.0.0) · [Author and publications](https://mbmarsirius.github.io/mustafa-bulutoglulari/)
 
 ## What changed in version 2
 

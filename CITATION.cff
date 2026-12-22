@@ -21,9 +21,10 @@ preferred-citation:
       affiliation: "Marsirius AI Labs"
       orcid: "https://orcid.org/0009-0007-7950-8040"
   publisher:
-    name: "GitHub"
+    name: "Zenodo"
   year: 2026
   month: 12
   date-published: "2026-12-22"
   version: "2.0.0"
-  url: "https://github.com/mbmarsirius/ulker22-hestia2/releases/tag/v2.0.0"
+  doi: "10.5281/zenodo.25533220"
+  url: "https://doi.org/10.5281/zenodo.25533220"
